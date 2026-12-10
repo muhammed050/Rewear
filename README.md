@@ -2,6 +2,8 @@
 
 **You already own the outfit.** A Next.js / Supabase fashion workspace with private wardrobe photos, outfit parsing, weighted closet matching, saved looks, collections, wear history, revocable public results, an AI stylist, trip packing, and server-verified Whop billing.
 
+This repository is being prepared as a **self-hosted source-code template**. Buyers bring their own Supabase, AI, Whop, email, and hosting accounts. See [MARKETPLACE.md](MARKETPLACE.md) for buyer setup and [MARKETPLACE-RELEASE-CHECKLIST.md](MARKETPLACE-RELEASE-CHECKLIST.md) for release requirements. The commercial license is currently a draft and must be completed before sale.
+
 ## Run
 
 ```sh
